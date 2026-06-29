@@ -1,0 +1,1 @@
+export const Peliculas = () => { return <h1>Lista de Películas</h1> }
